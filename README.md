@@ -138,7 +138,7 @@ These generated files are intentionally ignored by git in this repo so local res
 - Generated project briefs can include local paths, issue links, and contributor activity, so review them before sharing publicly.
 
 ## 📫 Let's Connect!
-If you like how this portfolio looks and performs, or if you just want to talk about front-end web development, feel free to reach out!
+If you like how this performs, or if you just want to talk, feel free to reach out!
 
 - **X (Twitter)**: [@nodesagar](https://x.com/nodesagar)
 - **LinkedIn**: [in/nodesagar](https://www.linkedin.com/in/nodesagar/)
