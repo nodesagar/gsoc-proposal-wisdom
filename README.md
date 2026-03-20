@@ -137,8 +137,17 @@ These generated files are intentionally ignored by git in this repo so local res
 - The proposal corpus layer is designed to be rerun on the full corpus when new proposals are added.
 - Generated project briefs can include local paths, issue links, and contributor activity, so review them before sharing publicly.
 
-## Publishing
+## 📫 Let's Connect!
+If you like how this portfolio looks and performs, or if you just want to talk about front-end web development, feel free to reach out!
 
-Before publishing this repo publicly, add the license you want to use.
+- **X (Twitter)**: [@nodesagar](https://x.com/nodesagar)
+- **LinkedIn**: [in/nodesagar](https://www.linkedin.com/in/nodesagar/)
+- **Instagram**: [@nodesagar](https://www.instagram.com/nodesagar/)
+- **Github**: [@nodesagar](https://github.com/nodesagar)
 
-This package intentionally does not choose a license for you.
+<br/>
+
+<p align="center">
+  Built with ❤️ and ☕ by <b>Sagar</b><br>
+  <i>If you found this project cool, consider giving it a ⭐!</i>
+</p>
