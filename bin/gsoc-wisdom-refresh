@@ -1,0 +1,25 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+if [[ "${1:-}" == "-h" || "${1:-}" == "--help" ]]; then
+  cat <<'EOF'
+Usage: gsoc-wisdom-refresh [corpus_root]
+
+Refresh proposal wisdom from the full proposal corpus.
+
+Defaults:
+  corpus_root: /Users/nodesagar/Documents/Experiments/fos-proposals
+EOF
+  exit 0
+fi
+
+SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+if [[ -f "$SCRIPT_DIR/../skill/scripts/run_pipeline.py" ]]; then
+  SKILL_ROOT="$(cd "$SCRIPT_DIR/../skill" && pwd)"
+else
+  CODEX_HOME_DIR="${CODEX_HOME:-$HOME/.codex}"
+  SKILL_ROOT="$CODEX_HOME_DIR/skills/gsoc-proposal-wisdom"
+fi
+
+CORPUS_ROOT="${1:-/Users/nodesagar/Documents/Experiments/fos-proposals}"
+exec python3 "$SKILL_ROOT/scripts/run_pipeline.py" --corpus-root "$CORPUS_ROOT"

@@ -1,0 +1,10 @@
+.DS_Store
+__pycache__/
+*.pyc
+
+skill/references/generated/*
+!skill/references/generated/.gitkeep
+!skill/references/generated/project_research/
+
+skill/references/generated/project_research/*
+!skill/references/generated/project_research/.gitkeep

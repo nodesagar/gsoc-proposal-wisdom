@@ -1,0 +1,4 @@
+interface:
+  display_name: "GSoC Proposal Wisdom"
+  short_description: "Turn corpus and repo insight into GSoC drafts"
+  default_prompt: "Use $gsoc-proposal-wisdom to analyze a proposal corpus, inspect the target repo and GitHub activity, and draft or refine a strong GSoC application."

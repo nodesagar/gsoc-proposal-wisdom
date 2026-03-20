@@ -1,0 +1,29 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+if [[ "${1:-}" == "-h" || "${1:-}" == "--help" ]]; then
+  cat <<'EOF'
+Usage: gsoc-project-research [args...]
+
+Run project research for the skill.
+
+Examples:
+  gsoc-project-research --repo-path /path/to/repo --github owner/repo --user your-login
+  gsoc-project-research --user your-login
+EOF
+  exit 0
+fi
+
+SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+if [[ -f "$SCRIPT_DIR/../skill/scripts/06_research_project.py" ]]; then
+  SKILL_ROOT="$(cd "$SCRIPT_DIR/../skill" && pwd)"
+else
+  CODEX_HOME_DIR="${CODEX_HOME:-$HOME/.codex}"
+  SKILL_ROOT="$CODEX_HOME_DIR/skills/gsoc-proposal-wisdom"
+fi
+
+if [[ $# -eq 0 ]]; then
+  exec python3 "$SKILL_ROOT/scripts/06_research_project.py" --repo-path "$PWD"
+fi
+
+exec python3 "$SKILL_ROOT/scripts/06_research_project.py" "$@"
